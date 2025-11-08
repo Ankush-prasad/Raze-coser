@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login & Signup</title>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+  }
+
+  body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at top left, #000000, #1a1a1a);
+    color: #fff;
+  }
+
+  .container {
+    background: rgba(20, 20, 20, 0.85);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 0, 0, 0.2);
+    border-radius: 18px;
+    box-shadow: 0 0 25px rgba(255, 0, 0, 0.3);
+    width: 340px;
+    padding: 40px 30px;
+    text-align: center;
+    transition: 0.3s ease;
+  }
+
+  h2 {
+    margin-bottom: 20px;
+    font-size: 26px;
+    color: #ff2e2e;
+    text-shadow: 0 0 8px rgba(255, 0, 0, 0.6);
+  }
+
+  input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.08);
+    color: #fff;
+    outline: none;
+    font-size: 15px;
+  }
+
+  input::placeholder {
+    color: #aaa;
+  }
+
+  button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    background: linear-gradient(90deg, #ff0000, #cc0000);
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  button:hover {
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.8);
+    transform: scale(1.03);
+  }
+
+  p {
+    margin-top: 15px;
+    font-size: 14px;
+  }
+
+  a {
+    color: #ff2e2e;
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+
+  .hidden {
+    display: none;
+  }
+
+  .welcome {
+    color: #ff2e2e;
+    text-align: center;
+    text-shadow: 0 0 10px red;
+  }
+
+  @media (max-width: 400px) {
+    .container {
+      width: 90%;
+      padding: 30px 20px;
+    }
+  }
+</style>
+</head>
+<body>
+
+  
+  <div class="container" id="loginBox">
+    <h2>Login</h2>
+    <input type="text" id="loginUser" placeholder="Username" required>
+    <input type="password" id="loginPass" placeholder="Password" required>
+    <button onclick="login()">Sign In</button>
+    <p>Don’t have an account? <a href="#" onclick="toggleForm()">Sign Up</a></p>
+  </div>
+
+  
+  <div class="container hidden" id="signupBox">
+    <h2>Sign Up</h2>
+    <input type="text" id="signupUser" placeholder="Create Username" required>
+    <input type="password" id="signupPass" placeholder="Create Password" required>
+    <button onclick="signup()">Register</button>
+    <p>Already have an account? <a href="#" onclick="toggleForm()">Login</a></p>
+  </div>
+
+
+<script>
+  const loginBox = document.getElementById('loginBox');
+  const signupBox = document.getElementById('signupBox');
+
+ 
+  function toggleForm() {
+    loginBox.classList.toggle('hidden');
+    signupBox.classList.toggle('hidden');
+  }
+
+
+  function signup() {
+    const user = document.getElementById("signupUser").value.trim();
+    const pass = document.getElementById("signupPass").value.trim();
+
+    if (!user || !pass) {
+      alert("Please fill all fields!");
+      return;
+    }
+
+    const savedUser = localStorage.getItem("username");
+
+    if (savedUser === user) {
+      alert("User already registered! Please login.");
+      toggleForm(); 
+      return;
+    }
+
+   
+    localStorage.setItem("username", user);
+    localStorage.setItem("password", pass);
+    alert("Signup successful! Now login.");
+    toggleForm();
+  }
+
+ 
+  function login() {
+    const user = document.getElementById("loginUser").value.trim();
+    const pass = document.getElementById("loginPass").value.trim();
+
+    const savedUser = localStorage.getItem("username");
+    const savedPass = localStorage.getItem("password");
+
+    if (user === savedUser && pass === savedPass) {
+      window.location.href = "mainpage.html"; 
+    } else {
+      alert("Invalid username or password!");
+    }
+  }
+</script>
+</body>
+</html>

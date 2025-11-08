@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+ <body>
+    <!--creating a nav section it contains in lect side it ha logo and the rigth side it contain search bar  dopdrown and hellow user name -->
+ 
+     <nav>
+    <div class="logo">🎬 Moodflix</div>
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Search movies..." />
+      <select id="genreFilter">
+        <option value="all">All</option>
+        <option value="action">Action</option>
+        <option value="comedy">Comedy</option>
+        <option value="romance">Romance</option>
+        <option value="sci-fi">Sci-Fi</option>
+      </select>
+      <button onclick="searchMovies()">Search</button>
+    </div>
+    <div class="right-items">
+      <div class="user-greeting">
+        <span id="username">Hello, Guest!</span>
+      </div>
+      <a class="about" href="about.html">About Us</a>
+    </div>
+  </nav>
+
+
+   <!-- Fullscreen Carousel -->
+<div class="scroll-container"><div class="image-track">
+<img src="img/treanding 1.jpg" alt="Trending Movie 1">
+<img src="img/treanding 2.jpg" alt="Trending Movie 2">
+<img src="img/treanding 3.jpg" alt="Trending Movie 3">
+<img src="img/treanding 1.jpg" alt="Trending Movie 1">
+<img src="img/treanding 2.jpg" alt="Trending Movie 2">
+<img src="img/treanding 3.jpg" alt="Trending Movie 3">
+</div></div>
+<!-- <----------------------------------------------Trending Section --------------------------------------------->
+
+
+  <section class="trending">
+    <h2>🔥 Trending Now</h2>
+
+    
+    <div class="movie-row left">
+      <img src="img/4.jpg" alt="Movie 1">
+      <div class="movie-info">
+        <h3>Salaar</h3>
+        <p>Action | 2025 | 2h 55m </p>
+        <p>An action film about two childhood friends, Deva (Prabhas) and Vardha (Prithviraj Sukumaran), from the fictional city-state of Khansaar.</p>
+      </div>
+    </div>
+
+    <!-- Movie 2 (Image Right) -->
+    <div class="movie-row right">
+      <img src="img/1.jpg" alt="Movie 2">
+      <div class="movie-info">
+        <h3>Our Fault</h3>
+        <p>Romance | 2025 | 1h 53m
+</p>
+        <p>The complex and passionate relationship between Noah and Nick, who are step-siblings and ex-lovers.</p>
+      </div>
+    </div>
+
+    <!-- Movie 3 (Image Left) -->
+    <div class="movie-row left">
+      <img src="img/2.jpg" alt="Movie 3">
+      <div class="movie-info">
+        <h3>Infinity Castle</h3>
+        <p>Anime | 2025 | 2h 35m </p>
+        <p>The Demon Slayer Corps infiltrating the demon lord Muzan Kibutsuji's lair, the Infinity Castle, to engage in a series of climactic battles against his top-ranking demons, the Upper Moons</p>
+      </div>
+    </div>
+
+    <!-- Movie 4 (Image Right) -->
+    <div class="movie-row right">
+      <img src="img/3.jpg" alt="Movie 4">
+      <div class="movie-info">
+        <h3>Mirai</h3>
+        <p>Action | 2025 | 2h 49m</p>
+        <p> An orphan who discovers he is destined to protect nine sacred scriptures from a villain who wants to use their power to become a god.</p>
+      </div>
+    </div>
+
+  </section>
+
+  
+  <footer class="footer">
+    
+  </footer>
+
+
+</body>
+</html>

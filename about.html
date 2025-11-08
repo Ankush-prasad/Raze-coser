@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Team Inferno</title>
+  <link rel="stylesheet" href="about.css">
+  <style>
+    /* ===== THEME ===== */
+    body {
+      background-color: #000;
+      color: #fff;
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    h1 {
+      text-align: center;
+      color: #ff1a1a;
+      margin-top: 50px;
+      font-size: 2.8em;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    p.subtitle {
+      text-align: center;
+      color: #ccc;
+      font-size: 1.1em;
+      margin-top: -10px;
+      margin-bottom: 60px;
+    }
+
+    /* ===== TEAM SECTION ===== */
+    .team-section {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 40px;
+      padding: 0 8% 80px;
+    }
+
+    .member-card {
+      background-color: #111;
+      border: 1px solid #ff1a1a;
+      border-radius: 15px;
+      width: 280px;
+      text-align: center;
+      padding: 30px 20px;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+      box-shadow: 0 0 15px rgba(255, 26, 26, 0.3);
+    }
+
+    .member-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 0 30px rgba(255, 26, 26, 0.8);
+    }
+
+    .member-card img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #ff1a1a;
+      margin-bottom: 15px;
+    }
+
+    .member-card h3 {
+      color: #ff1a1a;
+      margin: 10px 0 5px;
+      font-size: 1.4em;
+    }
+
+    .member-card p {
+      color: #ccc;
+      font-size: 0.95em;
+      line-height: 1.5;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background-color: #111;
+      text-align: center;
+      padding: 20px;
+      color: #999;
+      border-top: 1px solid #ff1a1a;
+      font-size: 0.9em;
+    }
+
+    footer a {
+      color: #ff1a1a;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>About Us</h1>
+  <p class="subtitle">Meet the passionate minds behind the creation</p>
+
+  <div class="team-section">
+    <div class="member-card">
+      <img src="img/sudip.jpg" alt="Sudip Kumar Mandal">
+      <h3>Sudip Kumar Mandal</h3>
+      <p>Frontend Developer passionate about crafting visually stunning and responsive designs with smooth user experience.</p>
+    </div>
+
+    <div class="member-card">
+      <img src="img/IMG_20240627_072220.jpg" alt="Ankush Kumar">
+      <h3>Ankush Kumar</h3>
+      <p>Backend & Database enthusiast who ensures the website runs fast, smooth, and secure — handling logic and storage.</p>
+    </div>
+
+    <div class="member-card">
+      <img src="img/sarthk.jpg" alt="Sarthak Babber">
+      <h3>Sarthak Babber</h3>
+      <p>Full Stack Developer and designer focusing on innovative ideas, responsiveness, and user-friendly web experiences.</p>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 Team RAZE CODERS | Built with ❤️  | <a href="mainpage.html">Back to Home</a></p>
+  </footer>
+
+</body>
+</html>
